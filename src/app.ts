@@ -7,6 +7,7 @@ import { authRoutes } from './modules/auth/auth.route';
 import { bookingRoutes } from './modules/booking/booking.route';
 import { eventRoutes } from './modules/event/event.route';
 import { AppError } from './utils/AppError';
+import { indexHtml } from './views/indexHtml';
 
 const app = express();
 
@@ -30,11 +31,7 @@ if (env.NODE_ENV !== 'test') {
 }
 
 app.get('/', (_req: Request, res: Response) => {
-  res.status(200).json({
-    success: true,
-    message: 'EventHive API is running',
-    data: null,
-  });
+  res.status(200).type('html').send(indexHtml);
 });
 
 app.use('/api/v1/auth', authRoutes);
