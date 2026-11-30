@@ -5,7 +5,7 @@ A modular, layered backend API for **EventHive** — an event & ticket booking p
 ## Live Deployment & Links
 
 - **Live Deployment URL:** `https://b8a2-eventhive-api-by-ab-mannan.vercel.app`
-- **Interview Video Link:** `<your-public-video-link>`
+- **Interview Video Link:** `https://drive.google.com/drive/folders/1Vy2cYSqNs3TAzHHYEWgNkf7-HGD1nc8_?usp=sharing`
 
 ## Architecture
 
